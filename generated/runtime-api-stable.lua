@@ -1,6 +1,6 @@
 return {
   application="factorio",
-  application_version="2.1.23",
+  application_version="2.1.25",
   api_version=6,
   stage="runtime",
   classes={
@@ -349,6 +349,7 @@ return {
     },
     LuaBootstrap={
       methods={
+        finish_test=true,
         generate_event_name=true,
         get_event_filter=true,
         get_event_handler=true,
@@ -382,7 +383,8 @@ return {
         feature_flags=true,
         level=true,
         mod_name=true,
-        object_name=true
+        object_name=true,
+        test_arg=true
       },
       operators={}
     },
@@ -1743,6 +1745,8 @@ return {
         enter_drop_mode_if_held_stack_spoiled=true,
         enter_vehicle_distance=true,
         erase_contents_when_mined=true,
+        exchange_input_lines=true,
+        exchange_output_lines=true,
         expires=true,
         explosion_beam=true,
         explosion_effect=true,
@@ -2832,6 +2836,7 @@ return {
         number=true,
         numeric=true,
         object_name=true,
+        opacity=true,
         parent=true,
         player_index=true,
         position=true,
@@ -2865,7 +2870,8 @@ return {
         vertical_scroll_policy=true,
         visible=true,
         word_wrap=true,
-        zoom=true
+        zoom=true,
+        zoom_limits=true
       },
       operators={
         index=true
@@ -3219,6 +3225,7 @@ return {
       methods={
         get_ammo_type=true,
         get_cursor_box_type=true,
+        get_draw_selection_counts=true,
         get_durability=true,
         get_entity_filter_mode=true,
         get_entity_filters=true,
@@ -4716,9 +4723,13 @@ return {
         is_preview=true,
         label=true,
         mapper_count=true,
+        name=true,
         object_name=true,
         planner_description=true,
         preview_icons=true,
+        prototype=true,
+        record_id=true,
+        shelf_index=true,
         tile_filter_count=true,
         tile_filter_mode=true,
         tile_filters=true,
@@ -4754,6 +4765,7 @@ return {
         alignment=true,
         angle=true,
         animation=true,
+        animation_frame=true,
         animation_offset=true,
         animation_speed=true,
         blink_interval=true,
@@ -4787,6 +4799,8 @@ return {
         scale=true,
         scale_with_zoom=true,
         sprite=true,
+        sprite_height=true,
+        sprite_width=true,
         start_angle=true,
         surface=true,
         tall=true,
@@ -5059,6 +5073,7 @@ return {
         camera_player_cursor_direction=true,
         camera_player_cursor_position=true,
         camera_position=true,
+        camera_show_alerts=true,
         camera_surface_index=true,
         camera_zoom=true,
         gui_tooltip_interval=true,
@@ -5793,6 +5808,7 @@ return {
         remove_item=true
       },
       attributes={
+        index=true,
         input_lines=true,
         line_length=true,
         object_name=true,
